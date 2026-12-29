@@ -5,6 +5,10 @@
 <h1 align="center">RustCloud</h1>
 
 <p align="center">
+  <strong>Русский</strong> · <a href="README.en.md">English</a>
+</p>
+
+<p align="center">
   Десктопный клиент и сопутствующие проекты для SoundCloud на Rust с GPU-интерфейсом Rune.
 </p>
 
@@ -13,7 +17,7 @@
 - **[RustCloud](https://github.com/rustcloud-app/RustCloud)**: клиент SoundCloud для Windows с lock-free выводом звука `cpal`, стримингом HLS, живой FFT-волной, локальной библиотекой SQLite, хранением токена в OS Keyring и Live Lyrics (`rustcloud-app/lyrics`, `lrclib.net`, `whisper.cpp`, `GigaAM v3`).
 - **[Lyrics](https://github.com/rustcloud-app/lyrics)**: публичная база `.lrc`, привязанная к числовым SoundCloud `track_id`, с автоматической проверкой и генерацией `index.json`.
 - **[Roles](https://github.com/rustcloud-app/roles)**: список ролей (`roles.json`) и благодарностей донатерам. Значок `supporter` выдаётся при донате от 500 ₽ через [CloudTips](https://pay.cloudtips.ru/p/0f9e310f) с указанием SoundCloud ID в комментарии.
-- **[Site](https://github.com/rustcloud-app/site)**: одностраничный лендинг на Rune Web для GitHub Pages.
+- **[Site](https://github.com/rustcloud-app/site)**: одностраничный статический лендинг для GitHub Pages.
 
 ## Быстрые ссылки
 
